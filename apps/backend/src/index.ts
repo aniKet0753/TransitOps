@@ -30,6 +30,11 @@ app.use("/api/maintenance", maintenanceRoutes);
 app.use("/api/expenses", expenseRoutes);
 app.use("/api/dashboard", dashboardRoutes);
 
+// Welcome page
+app.get("/", (req, res) => {
+  res.send("TransitOps Smart Transport Operations Platform Backend API is running successfully!");
+});
+
 // Health check
 app.get("/health", (req, res) => {
   res.json({ status: "healthy", timestamp: new Date().toISOString() });
