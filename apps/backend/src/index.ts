@@ -37,6 +37,10 @@ app.get("/health", (req, res) => {
 
 const port = process.env.PORT || 3001;
 
-app.listen(port, () => {
-  console.log(`HTTP server running on port ${port}`);
-});
+if (!process.env.VERCEL) {
+  app.listen(port, () => {
+    console.log(`HTTP server running on port ${port}`);
+  });
+}
+
+export default app;
