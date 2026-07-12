@@ -1,159 +1,349 @@
-# Turborepo starter
+<div align="center">
 
-This Turborepo starter is maintained by the Turborepo core team.
+# 🚛 TransitOps
+### Intelligent Fleet Management Platform
 
-## Using this example
+<p align="center">
+A modern, scalable fleet management platform built to streamline vehicle operations, driver management, trip tracking, maintenance scheduling, and financial insights.
+</p>
 
-Run the following command:
+![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)
+![Express](https://img.shields.io/badge/Express.js-black?style=for-the-badge&logo=express)
+![Supabase](https://img.shields.io/badge/Supabase-Database-green?style=for-the-badge&logo=supabase)
+![TurboRepo](https://img.shields.io/badge/TurboRepo-Monorepo-red?style=for-the-badge&logo=turborepo)
 
-```sh
-npx create-turbo@latest
+</div>
+
+---
+
+# 📖 Overview
+
+TransitOps is a full-stack fleet management solution designed to simplify transportation operations for organizations of all sizes.
+
+It provides a centralized dashboard for managing:
+
+- 🚚 Fleet Vehicles
+- 👨‍✈️ Drivers
+- 🛣️ Trips
+- 🔧 Vehicle Maintenance
+- 💰 Expenses
+- 📊 Business Analytics
+- 🔐 Secure Authentication
+
+Built with a modern monorepo architecture, TransitOps focuses on scalability, performance, maintainability, and an intuitive user experience.
+
+---
+
+# ✨ Key Features
+
+## 🔐 Authentication
+
+- Secure Login & Registration
+- JWT Authentication
+- Password Hashing using bcrypt
+- Role-Based Access Control (RBAC)
+
+Supported Roles:
+
+- Fleet Manager
+- Driver
+- Safety Officer
+- Financial Analyst
+
+---
+
+## 🚚 Vehicle Management
+
+- Register new vehicles
+- Update vehicle information
+- Track vehicle status
+- Maintain complete fleet inventory
+
+---
+
+## 👨‍✈️ Driver Management
+
+- Driver registration
+- Driver profile management
+- Assign drivers to trips
+- Driver status monitoring
+
+---
+
+## 🛣️ Trip Management
+
+- Create trips
+- Track active trips
+- View trip history
+- Manage trip lifecycle
+
+---
+
+## 🔧 Maintenance Management
+
+- Schedule maintenance
+- Track service history
+- Record maintenance costs
+- Preventive maintenance planning
+
+---
+
+## 💰 Expense Tracking
+
+- Fuel expenses
+- Repair expenses
+- Operational costs
+- Expense reports
+
+---
+
+## 📊 Dashboard & Analytics
+
+- Fleet overview
+- Driver statistics
+- Vehicle utilization
+- Maintenance insights
+- Expense summaries
+- Operational metrics
+
+---
+
+# 🏗️ Project Architecture
+
+```
+TransitOps
+│
+├── apps
+│   ├── web            → Next.js Frontend
+│   └── backend        → Express API
+│
+├── packages           → Shared packages
+│
+├── .github            → GitHub Actions
+│
+└── docs               → Documentation
 ```
 
-## What's inside?
+---
 
-This Turborepo includes the following packages/apps:
+# 🖥️ Frontend
 
-### Apps and Packages
+Built using **Next.js 16** with modern UI practices.
 
-- `docs`: a [Next.js](https://nextjs.org/) app
-- `web`: another [Next.js](https://nextjs.org/) app
-- `@repo/ui`: a stub React component library shared by both `web` and `docs` applications
-- `@repo/eslint-config`: `eslint` configurations (includes `eslint-config-next` and `eslint-config-prettier`)
-- `@repo/typescript-config`: `tsconfig.json`s used throughout the monorepo
+### Technologies
 
-Each package/app is 100% [TypeScript](https://www.typescriptlang.org/).
+- Next.js
+- React
+- TypeScript
+- CSS Modules
+- Turbopack
 
-### Utilities
+### Features
 
-This Turborepo has some additional tools already setup for you:
+- Responsive Design
+- Authentication UI
+- Dashboard
+- Forms
+- Modern Layout
+- Fast Navigation
 
-- [TypeScript](https://www.typescriptlang.org/) for static type checking
-- [ESLint](https://eslint.org/) for code linting
-- [Prettier](https://prettier.io) for code formatting
+---
 
-### Build
+# ⚙️ Backend
 
-To build all apps and packages, run the following command:
+REST API built with Express.js.
 
-With [global `turbo`](https://turborepo.dev/docs/getting-started/installation#global-installation) installed (recommended):
+### Technologies
 
-```sh
-cd my-turborepo
-turbo build
+- Express.js
+- TypeScript
+- JWT
+- bcrypt
+- Supabase SDK
+
+### Responsibilities
+
+- Authentication
+- Authorization
+- CRUD APIs
+- Business Logic
+- Validation
+- Database Communication
+
+---
+
+# 🗄️ Database
+
+Powered by **Supabase PostgreSQL**
+
+### Tables
+
+- Users
+- Vehicles
+- Drivers
+- Trips
+- Maintenance
+- Expenses
+
+### Features
+
+- PostgreSQL
+- Row Level Security
+- Secure API Access
+- Cloud Hosted
+- Scalable Database
+
+---
+
+# 🔒 Security
+
+- JWT Authentication
+- Password Hashing
+- Protected Routes
+- Role-Based Authorization
+- Secure Environment Variables
+
+---
+
+# 🚀 Tech Stack
+
+| Category | Technology |
+|-----------|------------|
+| Frontend | Next.js 16 |
+| Language | TypeScript |
+| Backend | Express.js |
+| Database | Supabase PostgreSQL |
+| Authentication | JWT |
+| Password Security | bcrypt |
+| Package Manager | pnpm |
+| Monorepo | TurboRepo |
+| Version Control | Git & GitHub |
+| CI | GitHub Actions |
+
+---
+
+# 📂 Folder Structure
+
+```
+apps/
+
+├── web/
+│   ├── app/
+│   ├── public/
+│   └── package.json
+│
+├── backend/
+│   ├── src/
+│   │   ├── routes/
+│   │   ├── middleware/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   └── index.ts
+│   └── package.json
 ```
 
-Without global `turbo`, use your package manager:
+---
 
-```sh
-cd my-turborepo
-npx turbo build
-pnpm dlx turbo build
-pnpm exec turbo build
+# ⚡ Getting Started
+
+## Clone Repository
+
+```bash
+git clone https://github.com/yourusername/TransitOps.git
+
+cd TransitOps
 ```
 
-You can build a specific package by using a [filter](https://turborepo.dev/docs/crafting-your-repository/running-tasks#using-filters):
+---
 
-With [global `turbo`](https://turborepo.dev/docs/getting-started/installation#global-installation) installed:
+## Install Dependencies
 
-```sh
-turbo build --filter=docs
+```bash
+pnpm install
 ```
 
-Without global `turbo`:
+---
 
-```sh
-npx turbo build --filter=docs
-pnpm exec turbo build --filter=docs
-pnpm exec turbo build --filter=docs
+## Run Development Server
+
+```bash
+pnpm dev
 ```
 
-### Develop
+---
 
-To develop all apps and packages, run the following command:
+## Build
 
-With [global `turbo`](https://turborepo.dev/docs/getting-started/installation#global-installation) installed (recommended):
-
-```sh
-cd my-turborepo
-turbo dev
+```bash
+pnpm build
 ```
 
-Without global `turbo`, use your package manager:
+---
 
-```sh
-cd my-turborepo
-npx turbo dev
-pnpm exec turbo dev
-pnpm exec turbo dev
+# 🔑 Environment Variables
+
+Backend
+
+```env
+SUPABASE_URL=your_supabase_url
+
+SUPABASE_KEY=your_supabase_key
+
+JWT_SECRET=your_jwt_secret
 ```
 
-You can develop a specific package by using a [filter](https://turborepo.dev/docs/crafting-your-repository/running-tasks#using-filters):
+---
 
-With [global `turbo`](https://turborepo.dev/docs/getting-started/installation#global-installation) installed:
+# 🚀 CI/CD
 
-```sh
-turbo dev --filter=web
-```
+GitHub Actions automatically:
 
-Without global `turbo`:
+- Installs dependencies
+- Builds the project
+- Validates every Pull Request
+- Ensures production-ready code quality
 
-```sh
-npx turbo dev --filter=web
-pnpm exec turbo dev --filter=web
-pnpm exec turbo dev --filter=web
-```
+---
 
-### Remote Caching
+# 💡 Why TransitOps?
 
-> [!TIP]
-> Vercel Remote Cache is free for all plans. Get started today at [vercel.com](https://vercel.com/signup?utm_source=remote-cache-sdk&utm_campaign=free_remote_cache).
+Traditional fleet management systems are often fragmented, making it difficult to monitor operations efficiently.
 
-Turborepo can use a technique known as [Remote Caching](https://turborepo.dev/docs/core-concepts/remote-caching) to share cache artifacts across machines, enabling you to share build caches with your team and CI/CD pipelines.
+TransitOps centralizes fleet management into a single platform, enabling organizations to:
 
-By default, Turborepo will cache locally. To enable Remote Caching you will need an account with Vercel. If you don't have an account you can [create one](https://vercel.com/signup?utm_source=turborepo-examples), then enter the following commands:
+- Improve operational efficiency
+- Reduce maintenance costs
+- Monitor vehicle performance
+- Manage drivers effectively
+- Track expenses
+- Make data-driven decisions
 
-With [global `turbo`](https://turborepo.dev/docs/getting-started/installation#global-installation) installed (recommended):
+---
 
-```sh
-cd my-turborepo
-turbo login
-```
+# 🌟 Future Improvements
 
-Without global `turbo`, use your package manager:
+- Live GPS Tracking
+- Real-Time Notifications
+- Predictive Maintenance
+- AI-based Route Optimization
+- Fuel Consumption Analytics
+- Mobile Application
+- Reports Export (PDF/Excel)
+- Multi-Organization Support
 
-```sh
-cd my-turborepo
-npx turbo login
-pnpm exec turbo login
-pnpm exec turbo login
-```
+---
 
-This will authenticate the Turborepo CLI with your [Vercel account](https://vercel.com/docs/concepts/personal-accounts/overview).
+# 👥 Team
 
-Next, you can link your Turborepo to your Remote Cache by running the following command from the root of your Turborepo:
+Built with ❤️ during the **Odoo Hackathon 2026**.
 
-With [global `turbo`](https://turborepo.dev/docs/getting-started/installation#global-installation) installed:
+---
 
-```sh
-turbo link
-```
+<div align="center">
 
-Without global `turbo`:
+### ⭐ If you like this project, consider giving it a star!
 
-```sh
-npx turbo link
-pnpm exec turbo link
-pnpm exec turbo link
-```
+Made with ❤️ using Next.js, Express, Supabase & TurboRepo.
 
-## Useful Links
-
-Learn more about the power of Turborepo:
-
-- [Tasks](https://turborepo.dev/docs/crafting-your-repository/running-tasks)
-- [Caching](https://turborepo.dev/docs/crafting-your-repository/caching)
-- [Remote Caching](https://turborepo.dev/docs/core-concepts/remote-caching)
-- [Filtering](https://turborepo.dev/docs/crafting-your-repository/running-tasks#using-filters)
-- [Configuration Options](https://turborepo.dev/docs/reference/configuration)
-- [CLI Usage](https://turborepo.dev/docs/reference/command-line-reference)
+</div>
