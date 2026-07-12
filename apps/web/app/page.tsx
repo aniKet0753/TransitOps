@@ -22,6 +22,9 @@ import {
 
 // API helper
 const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:3001";
+const getApiUrl = (endpoint: string) => {
+  return `${API_URL}${endpoint}`.replace(/([^:]\/)\/+/g, "$1");
+};
 
 interface UserInfo {
   id: string;
@@ -394,7 +397,7 @@ export default function Home() {
       : { email: authEmail, password: authPassword };
 
     try {
-      const res = await fetch(`${API_URL}${endpoint}`, {
+      const res = await fetch(getApiUrl(endpoint), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload)
@@ -437,7 +440,7 @@ export default function Home() {
       "Authorization": `Bearer ${token}`,
       ...(options.headers || {})
     };
-    const res = await fetch(`${API_URL}${endpoint}`, { ...options, headers });
+    const res = await fetch(getApiUrl(endpoint), { ...options, headers });
     const data = await res.json();
     if (!res.ok) {
       throw new Error(data.error || "API Request failed");
